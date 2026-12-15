@@ -1,0 +1,16 @@
+# Local AI agent configurations
+.agent/
+.agents/
+.antigravity/
+
+# Frontend builds and dependencies
+node_modules/
+dist/
+build/
+
+# IDE and OS metadata
+.vscode/
+.idea/
+.DS_Store
+__MACOSX/
+Thumbs.db
